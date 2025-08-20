@@ -1,0 +1,9 @@
+O FrameLayout é o mais simples, ele empilha os elementos um sobre o outro, como se fosse uma pilha de cartas. É muito usado quando você quer exibir apenas um item de cada vez ou sobrepor elementos, como uma imagem de fundo e um botão em cima.
+
+O LinearLayout organiza os elementos em linha, seja vertical ou horizontal. Ele é útil quando você tem poucos elementos e quer uma organização simples e sequencial, como um formulário com campos de texto e botões empilhados.
+
+O RelativeLayout permite posicionar elementos em relação a outros, por exemplo, um botão que fica abaixo de um texto ou alinhado à direita da tela. Ele dá mais flexibilidade que o LinearLayout, mas pode ficar confuso se a tela tiver muitos elementos.
+
+Já o ConstraintLayout é uma evolução do RelativeLayout, mais poderoso e otimizado. Ele permite criar telas complexas e responsivas com menos hierarquia de layouts, o que melhora a performance. Hoje em dia, é o layout mais recomendado para interfaces modernas no Android.
+
+Por fim, temos o RecyclerView, que não é exatamente um layout, mas sim um componente para exibir listas grandes e dinâmicas de forma eficiente. Diferente do antigo ListView, o RecyclerView reaproveita as views que saem da tela, economizando memória e processamento. Ele é a escolha ideal quando você precisa mostrar listas ou grades de itens, como contatos, produtos ou feeds de redes sociais.
